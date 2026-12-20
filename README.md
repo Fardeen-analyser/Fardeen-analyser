@@ -6,7 +6,7 @@
 <!-- Custom Banner (Using raw link so it loads reliably) -->
 <img src="https://raw.githubusercontent.com/Fardeen-analyser/Fardeen-analyser/main/fardeen_1.webp" width="100%" alt="Fardeen Khan Banner"/>
 
-<br/>
+
 
 <!-- Animated Typing SVG -->
 <a href="https://github.com/Fardeen-analyser">
