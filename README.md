@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://github.com/Fardeen-analyser/Fardeen-analyser/blob/main/ok.png" width="100%" alt="Fardeen Khan Banner"/>
+<img src="https://github.com/Fardeen-analyser/Fardeen-analyser/blob/main/fardeen.png" width="100%" alt="Fardeen Khan Banner"/>
 
 <br/>
 
