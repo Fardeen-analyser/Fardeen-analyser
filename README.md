@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated 3D-style Waving Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0284C7&height=200&section=header&text=Fardeen%20Khan&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Data%20Scientist%20|%20ML%20Engineer%20|%20Frontend%20Developer&descAlignY=58&descSize=20" width="100%" alt="Fardeen Khan Header"/>
+<img src="https://capsule-render.vercel.app/api?type=react&color=0:0F172A,50:1E3A8A,100:0284C7&height=200&section=header&text=Fardeen%20Khan&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Data%20Scientist%20|%20ML%20Engineer%20|%20Frontend%20Developer&descAlignY=58&descSize=20" width="100%" alt="Fardeen Khan Header"/>
 
 <!-- Custom Banner (Using raw link so it loads reliably) -->
 <img src="https://raw.githubusercontent.com/Fardeen-analyser/Fardeen-analyser/main/fardeen_1.webp" width="100%" alt="Fardeen Khan Banner"/>
